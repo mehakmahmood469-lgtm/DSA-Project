@@ -1,5 +1,7 @@
+
 #include <iostream>
 #include <cstdlib>
+#include "include/Freight_Lab8.h"
 using namespace std;
 
 int main()
@@ -18,7 +20,8 @@ int main()
         cout << "5. Lab 5\n";
         cout << "6. Lab 6\n";
         cout << "7. Lab 7\n";
-        cout << "8. Exit\n";
+        cout << "8. Lab 8 - Binary Search Tree\n";
+        cout << "9. Exit\n";
         cout << "\nEnter Lab Number: ";
         cin >> choice;
 
@@ -31,11 +34,12 @@ int main()
         case 5: system("FreightLab5.exe"); break;
         case 6: system("FreightLab6.exe"); break;
         case 7: system("FreightLab7.exe"); break;
-        case 8: cout << "Program Exited Successfully!\n"; break;
+        case 8: runFreightLab8(); break;
+        case 9: cout << "Program Exited Successfully!\n"; break;
         default: cout << "Invalid choice!\n";
         }
 
-    } while (choice != 8);
+    } while (choice != 9);
 
     return 0;
 }
