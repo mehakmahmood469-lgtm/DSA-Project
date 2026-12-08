@@ -1,7 +1,11 @@
 
 #include <iostream>
 #include <cstdlib>
+#include <string>
+
 #include "include/Library_Lab8.h"
+#include "include/Library_Lab9.h"
+
 using namespace std;
 
 int main()
@@ -21,7 +25,9 @@ int main()
         cout << "6. Lab 6 - Circular Linked List\n";
         cout << "7. Lab 7 - Doubly Linked List\n";
         cout << "8. Lab 8 - Binary Search Tree\n";
-        cout << "9. Exit\n";
+        cout << "9. Lab 9 - Hash Table\n";
+        cout << "10. Exit\n";
+
         cout << "\nEnter Lab Number: ";
         cin >> choice;
 
@@ -36,6 +42,10 @@ int main()
         }
         else if (choice == 9)
         {
+            runLibraryLab9();
+        }
+        else if (choice == 10)
+        {
             cout << "Exiting Library System.\n";
         }
         else
@@ -43,7 +53,7 @@ int main()
             cout << "Invalid Choice!\n";
         }
 
-    } while (choice != 9);
+    } while (choice != 10);
 
     return 0;
 }
